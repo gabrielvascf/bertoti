@@ -10,3 +10,9 @@
 [submodule "Portfolio/repos/fatec-api-ads-4"]
 	path = Portfolio/repos/fatec-api-ads-4
 	url = https://github.com/gabrielvascf/fatec-api-ads-4
+[submodule "Portfolio/repos/fatec-api-bd-4"]
+	path = Portfolio/repos/fatec-api-bd-4
+	url = https://github.com/gabrielvascf/fatec-api-bd-4
+[submodule "Portfolio/repos/fatec-api-bd-5"]
+	path = Portfolio/repos/fatec-api-bd-5
+	url = https://github.com/gabrielvascf/fatec-api-bd-5
