@@ -15,7 +15,7 @@ No segundo semestre de 2025, ingressei como aluno de Iniciação Científica no 
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
@@ -372,3 +372,63 @@ Contribuí para estruturar o processo de evolução do banco desde a alteração
 **Documentação técnica:** registrei o modelo, o fluxo de dados e os relacionamentos do Data Warehouse de forma alinhada ao diagrama e ao código.
 
 **Colaboração:** contribuí para que a equipe tivesse uma referência comum para discutir a estrutura dos dados e a evolução da API.
+
+### Em 2026-2
+
+## IAzimute — Plataforma de gestão e busca inteligente de documentos
+
+### Empresa Parceira: Akaer
+
+### Problema
+Engenheiros enfrentavam dificuldades para localizar e classificar documentos técnicos e regulatórios. A busca e a categorização manuais exigiam a leitura de muitos arquivos, consumindo tempo e interrompendo outras atividades.
+
+### Solução Entregue pela Equipe
+A equipe desenvolveu a IAzimute, uma aplicação web para centralizar documentos e facilitar sua organização e consulta. A plataforma permite buscar por nome e conteúdo, filtrar documentos por normas e etiquetas, classificá-los automaticamente e controlar o acesso por nível e setor. Também contempla visualização segura, envio de documentos e recursos de busca semântica com IA local.
+
+[Repositório do Projeto](https://github.com/gabrielvascf/fatec-api-bd-6)
+
+#### Tecnologias Utilizadas
+
+- **Python e Django**: desenvolvimento do backend e da API.
+- **React e JavaScript**: construção da interface web.
+- **PostgreSQL**: armazenamento dos dados da aplicação.
+- **Docker e Docker Compose**: configuração dos ambientes de execução e testes.
+- **Keycloak**: autenticação e controle de acesso.
+- **llama.cpp**: recursos locais de IA para busca semântica e RAG.
+- **BERTopic**: classificação automática de documentos por etiquetas.
+- **Pytest, GitHub Actions e SonarQube**: testes, integração contínua e análise de qualidade.
+
+#### Contribuições Pessoais
+
+<details>
+  <summary>Atuação como Scrum Master</summary>
+  <br>
+Atuei como Scrum Master, apoiando a organização e o acompanhamento das Sprints, facilitando a comunicação entre os membros da equipe e ajudando a manter o backlog, as entregas alinhadas, removendo impedimentos e organizando os ritos e artefatos da metodologia Scrum.
+</details>
+
+<details>
+  <summary>Classificação automática de documentos</summary>
+  <br>
+Implementei o serviço de etiquetação de documentos com BERTopic e integrei seu uso ao endpoint de cadastro de documentos. Também configurei as dependências e o versionamento do modelo, além de preparar scripts e documentação para seu treinamento e inspeção.
+</details>
+
+<details>
+  <summary>Estrutura e qualidade do backend</summary>
+  <br>
+Contribuí para estruturar o backend Django e os arquivos de implantação. Configurei etapas de integração contínua para build, análise de código e integração com SonarQube, além de ajustar a preparação dos relatórios de testes.
+</details>
+
+#### Hard Skills
+
+- **Python / Django**: conhecimento com autonomia
+- **APIs REST e testes com Pytest**: conhecimento com autonomia
+- **BERTopic e classificação de documentos**: conhecimento com autonomia
+- **Docker e integração contínua**: conhecimento com autonomia
+
+#### Soft Skills
+
+**Liderança**: Como Scrum Master, apoiei a equipe na organização do trabalho e na manutenção de um fluxo colaborativo entre as Sprints.
+
+**Comunicação e colaboração**: Facilitei o alinhamento entre as pessoas da equipe para acompanhar o backlog e as entregas do projeto.
+
+**Organização**: Acompanhei prioridades e atividades para ajudar a equipe a manter o foco nos objetivos de cada Sprint utilizando as plataformas Jira e Confluence.
